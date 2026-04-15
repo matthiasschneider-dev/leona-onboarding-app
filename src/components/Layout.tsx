@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link, useLocation, Outlet } from 'react-router-dom';
 import {
   LayoutDashboard,
@@ -11,8 +11,6 @@ import {
   CheckSquare,
   Calendar,
   Menu,
-  X,
-  Zap,
 } from 'lucide-react';
 import { useApp } from '../lib/AppContext';
 import Toast from './Toast';
@@ -29,7 +27,7 @@ const navigation = [
   { name: 'Schedule', path: '/schedule', icon: Calendar },
 ];
 
-const Layout: React.FC = () => {
+const Layout = () => {
   const location = useLocation();
   const { brand, toast, showToast } = useApp();
   const [sidebarOpen, setSidebarOpen] = useState(false);

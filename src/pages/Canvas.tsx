@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { Save, FileText, Plus, Trash2, Share2 } from 'lucide-react';
+import { Save, FileText, Plus, Trash2 } from 'lucide-react';
 import { useApp } from '../lib/AppContext';
 import Modal from '../components/Modal';
 
 const Canvas: React.FC = () => {
-  const { canvas, updateCanvas, addMetric, updateMetric, removeMetric, addMilestone, updateMilestone, removeMilestone, showToast } = useApp();
+  const { canvas, updateCanvas, showToast } = useApp();
   const [formData, setFormData] = useState(canvas);
   const [showExportModal, setShowExportModal] = useState(false);
 
